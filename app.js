@@ -179,7 +179,7 @@ const generationCountStorageKey = "sensilab-generation-count";
 const channelJoinedStorageKey = "sensilab-channel-joined";
 const legacyUnlockedStorageKey = "sensilab-generation-unlocked";
 const initialGenerationLimit = 2;
-const postJoinGenerationLimit = 1;
+const postJoinGenerationLimit = 2;
 let successfulGenerationCount = Math.max(0, Number.parseInt(localStorage.getItem(generationCountStorageKey) || "0", 10) || 0);
 const savedChannelJoined = localStorage.getItem(channelJoinedStorageKey);
 let channelJoined = savedChannelJoined === "true" || localStorage.getItem(legacyUnlockedStorageKey) === "true";
